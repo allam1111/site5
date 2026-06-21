@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOHÈME — Free Spirit Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">BOHÈME</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+        <div class="wave-header">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,25 1440,30 L1440,60 L0,60 Z" fill="#FFF8F0"/>
+            </svg>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/6567806/6567806-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content float-in">
+            <div class="hero-flower">✿</div>
+            <p class="hero-subtitle">Free Spirit Collection</p>
+            <h1 class="hero-title">Wear Your<br><em>Wild Side</em></h1>
+            <p class="hero-desc">Handcrafted boho pieces inspired by sun-drenched travels and untamed landscapes.</p>
+            <a href="#shop" class="hero-btn">Discover More ✦</a>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,100 L0,100 Z" fill="#FFF8F0"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="shop">
+        <div class="section-header float-in">
+            <span class="section-deco">✦ ✦ ✦</span>
+            <h2 class="section-title">Handpicked Treasures</h2>
+            <p class="section-desc">Each piece tells a story of faraway places and artisan craftsmanship.</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Handmade</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Crochet Maxi Dress</h3>
+                    <p class="product-price">$128</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#e8c9a0" style="background:#e8c9a0;" title="Sand"></span>
+                        <span class="color-dot" data-color="#C2703E" style="background:#C2703E;" title="Terracotta"></span>
+                        <span class="color-dot" data-color="#87A878" style="background:#87A878;" title="Sage"></span>
+                        <span class="color-dot" data-color="#FFF8F0" style="background:#FFF8F0; border:1px solid #ccc;" title="Cream"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Suede Fringe Jacket</h3>
+                    <p class="product-price">$215</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#C2703E" style="background:#C2703E;" title="Terracotta"></span>
+                        <span class="color-dot" data-color="#5C4033" style="background:#5C4033;" title="Brown"></span>
+                        <span class="color-dot" data-color="#d4c5a0" style="background:#d4c5a0;" title="Tan"></span>
+                        <span class="color-dot" data-color="#2F2F2F" style="background:#2F2F2F;" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Eco</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Flowy Palazzo Pants</h3>
+                    <p class="product-price">$89</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#87A878" style="background:#87A878;" title="Sage"></span>
+                        <span class="color-dot" data-color="#C2703E" style="background:#C2703E;" title="Terracotta"></span>
+                        <span class="color-dot" data-color="#e8dfd4" style="background:#e8dfd4; border:1px solid #ccc;" title="Oat"></span>
+                        <span class="color-dot" data-color="#3d3d3d" style="background:#3d3d3d;" title="Charcoal"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Embroidered Tunic Top</h3>
+                    <p class="product-price">$72</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#f5e6d0" style="background:#f5e6d0; border:1px solid #ccc;" title="Cream"></span>
+                        <span class="color-dot" data-color="#87A878" style="background:#87A878;" title="Sage"></span>
+                        <span class="color-dot" data-color="#C2703E" style="background:#C2703E;" title="Rust"></span>
+                        <span class="color-dot" data-color="#B8860B" style="background:#B8860B;" title="Mustard"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Woven Raffia Hat</h3>
+                    <p class="product-price">$45</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#B8860B" style="background:#B8860B;" title="Natural"></span>
+                        <span class="color-dot" data-color="#C2703E" style="background:#C2703E;" title="Terracotta"></span>
+                        <span class="color-dot" data-color="#f5e6d0" style="background:#f5e6d0; border:1px solid #ccc;" title="Cream"></span>
+                        <span class="color-dot" data-color="#2F2F2F" style="background:#2F2F2F;" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn active">One Size</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card float-in">
+                <div class="product-image-wrap">
+                    <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;"></div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Leather Ankle Boots</h3>
+                    <p class="product-price">$168</p>
+                    <div class="color-selector">
+                        <span class="color-dot active" data-color="#d4a574" style="background:#d4a574;" title="Tan"></span>
+                        <span class="color-dot" data-color="#5C4033" style="background:#5C4033;" title="Chocolate"></span>
+                        <span class="color-dot" data-color="#2F2F2F" style="background:#2F2F2F;" title="Black"></span>
+                        <span class="color-dot" data-color="#C2703E" style="background:#C2703E;" title="Rust"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-btn">XS</button>
+                        <button class="size-btn">S</button>
+                        <button class="size-btn active">M</button>
+                        <button class="size-btn">L</button>
+                        <button class="size-btn">XL</button>
+                        <button class="size-btn">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Basket ✦</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-wave-top">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 C360,0 720,60 1080,30 C1260,15 1380,35 1440,30 L1440,0 L0,0 Z" fill="#FFF8F0"/>
+            </svg>
+        </div>
+        <div class="about-inner">
+            <div class="about-container float-in">
+                <div class="about-image" style="background: linear-gradient(145deg, #C2703E, #87A878, #B8860B);
+                    border-radius: 200px 200px 20px 20px;"></div>
+                <div class="about-text">
+                    <span class="section-deco">✦</span>
+                    <h2 class="section-title">Wanderlust<br>in Every Thread</h2>
+                    <p>BOHÈME was born from a love of travel and a passion for artisan craft. We partner with makers across Morocco, India, and Guatemala to bring you one-of-a-kind pieces dyed with natural pigments and woven by hand.</p>
+                    <p>Every purchase supports fair trade practices and sustainable fashion. Because beauty should never cost the Earth.</p>
+                    <a href="#shop" class="about-link">Shop With Purpose →</a>
+                </div>
+            </div>
+        </div>
+        <div class="about-wave-bottom">
+            <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+                <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,25 1440,30 L1440,60 L0,60 Z" fill="#FFF8F0"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">BOHÈME</h3>
+                <p>Free spirit fashion, handcrafted with love. Ethically made, naturally dyed, uniquely you.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#">Journal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Care</h4>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Find Us</h4>
+                <ul>
+                    <li>Marrakech & Online</li>
+                    <li>hello@boheme.co</li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>✦ &copy; 2026 BOHÈME. All rights reserved. ✦</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
